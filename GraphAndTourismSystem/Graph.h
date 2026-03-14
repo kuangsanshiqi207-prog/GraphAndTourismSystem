@@ -32,7 +32,7 @@ public:
 	~Graph();
 
 	int getVexNum();
-	void setVexNum();
+	void setVexNum(int VexNum);
 
 	const Vex* getVexData() const;
 	Vex getVexElement(int index) const;

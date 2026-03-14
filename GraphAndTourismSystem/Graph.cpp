@@ -49,6 +49,15 @@ Graph::~Graph()
 	delete[] Vexs;
 }
 
+int Graph::getVexNum()
+{
+	return this->VexNum;
+}
+void Graph::setVexNum(int VexNum)
+{
+	this->VexNum = VexNum;
+}
+
 const Vex* Graph::getVexData() const
 {
 	return Vexs;
