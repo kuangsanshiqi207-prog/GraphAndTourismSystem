@@ -11,7 +11,3 @@ void shouMenu()
 	cout << "0.ÍË³ö"<< endl;
 }
 
-void creatorGraph()
-{
-
-}
