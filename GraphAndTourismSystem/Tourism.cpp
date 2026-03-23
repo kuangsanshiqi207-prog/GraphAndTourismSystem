@@ -5,6 +5,8 @@ char edgeFilename[100] = "E:\\homework\\shujujiegoushiyan\\documents\\Edge.txt.t
 char vexFilename[100] = "E:\\homework\\shujujiegoushiyan\\documents\\Vex.txt.txt";
 
 
+
+
 void creatorGraph()
 {
 	if (graph != NULL) {
