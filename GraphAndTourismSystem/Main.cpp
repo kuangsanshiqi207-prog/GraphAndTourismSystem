@@ -4,24 +4,30 @@ using namespace std;
 
 int main()
 {
-	int exit = 1;
+	int running = 1;
+	string input="";
 	int choice = 0;
 	cout << "欢迎进入景区信息管理系统\n" << endl;
-	while (exit)
+	while (running)
 	{
 		shouMenu();
-		cout << "请选择功能: " << endl;
-		cin >> choice;
+		cout << "请选择功能: ";
+		if ((choice = safeReadInt()) == -1)
+		{
+			continue;
+		}
+		
 		switch (choice)
 		{
-		case 1:cout << "1.创建景区景点图" << endl; break;
-		case 2:cout << "2.查询景点信息" << endl; break;
-		case 3:cout << "3.旅游景点导航" << endl; break;
-		case 4:cout << "4.搜索最短路径" << endl; break;
-		case 5:cout << "5.铺设电路规划" << endl; break;
-		case 0:exit = 0; break;
+		case 1:creatorGraph(); break;
+		case 2:queryGraph(); break;
+		case 3:findPathGraph(); break;
+		case 4:findShortPathGraph(); break;
+		case 5:guideEletirGraph(); break;
+		case 0:running = 0; break;
+		default:cout << "无效的选择" << endl; break;
 		}
-		if (exit == 0)
+		if (running == 0)
 		{
 			cout << "欢迎下次光临" << endl;
 			break;
